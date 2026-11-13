@@ -11,6 +11,7 @@ Just an IT student exploring technology, always curious about how things work an
 - 🔍 **Reverse Engineering** — pulling things apart to understand them
 - ⚙️ **System Development** — building closer to the metal
 - 🌐 **Web Application Development** — crafting experiences on the web
+- 🧪 **Science Simulations** — interactive 2D/3D labs for physics, chemistry and math
 
 ---
 
