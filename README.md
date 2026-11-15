@@ -31,7 +31,7 @@ Just an IT student exploring technology, always curious about how things work an
 ### 🌐 Contact me
 
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?style=flat&logo=facebook&logoColor=white)](https://www.facebook.com/khoipm06)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=flat&logo=discord&logoColor=white)](https://discordapp.com/users/536530723239100426)
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=flat&logo=discord&logoColor=white)](https://discord.com/users/536530723239100426)
 [![Matrix](https://img.shields.io/badge/Matrix-000?style=flat&logo=matrix&logoColor=white)](https://matrix.to/#/@khoipm06:matrix.org)
 [![Telegram](https://img.shields.io/badge/Telegram-%2326A5E4.svg?style=flat&logo=telegram&logoColor=white)](https://t.me/khoipm06)
 [![Gravatar](https://img.shields.io/badge/Gravatar-%231E8CBE.svg?style=flat&logo=gravatar&logoColor=white)](https://gravatar.com/khoipm06)
