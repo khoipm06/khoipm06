@@ -15,6 +15,12 @@ Just an IT student exploring technology, always curious about how things work an
 
 ---
 
+### 📚 Learning
+
+Rust, WebGL, and how to make teaching tools that don't feel like homework.
+
+---
+
 ### 🚀 Projects I keep working on
 
 - [OpenLab Sim](https://github.com/khoipm06/openlab-sim) — physics, chemistry and biology sims you can break on purpose
