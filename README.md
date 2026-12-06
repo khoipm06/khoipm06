@@ -18,7 +18,7 @@ Just an IT student exploring technology, always curious about how things work an
 
 - [OpenLab Sim](https://github.com/khoipm06/openlab-sim) — physics, chemistry and biology sims you can break on purpose
 - [WinLVM](https://github.com/khoipm06/WinLVM) — LVM-style volume manager for Windows
-- **WinLUKS** — native Windows driver and CLI for Linux LUKS1/LUKS2 encrypted volumes
+- [WinLUKS](https://github.com/khoipm06/WinLUKS) — native Windows driver and CLI for Linux LUKS1/LUKS2 encrypted volumes
 - [linux-sidecar](https://github.com/khoipm06/linux-sidecar) — virtual extended display controller for Linux over Sunshine and Moonlight
 
 ---
