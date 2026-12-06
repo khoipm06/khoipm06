@@ -10,14 +10,7 @@ Just an IT student exploring technology, always curious about how things work an
 
 - 🔍 **Reverse Engineering** — pulling things apart to understand them
 - ⚙️ **System Development** — building closer to the metal
-- 🌐 **Web Application Development** — crafting experiences on the web
-- 🧪 **Science Simulations** — interactive 2D/3D labs for physics, chemistry and math
-
----
-
-### 📚 Learning
-
-Rust, WebGL, and how to make teaching tools that don't feel like homework.
+- 🤖 **AI & Agent Tooling** — local inference, bridges, and guardrails for coding agents
 
 ---
 
@@ -25,7 +18,8 @@ Rust, WebGL, and how to make teaching tools that don't feel like homework.
 
 - [OpenLab Sim](https://github.com/khoipm06/openlab-sim) — physics, chemistry and biology sims you can break on purpose
 - [WinLVM](https://github.com/khoipm06/WinLVM) — LVM-style volume manager for Windows
-- [linux-sidecar](https://github.com/khoipm06/linux-sidecar) — sidecar daemon for Linux diagnostics
+- **WinLUKS** — native Windows driver and CLI for Linux LUKS1/LUKS2 encrypted volumes
+- [linux-sidecar](https://github.com/khoipm06/linux-sidecar) — virtual extended display controller for Linux over Sunshine and Moonlight
 
 ---
 
