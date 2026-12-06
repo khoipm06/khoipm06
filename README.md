@@ -32,8 +32,8 @@ Rust, WebGL, and how to make teaching tools that don't feel like homework.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khoipm06&show_icons=true&count_private=true&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e&title_color=b4befe&icon_color=cba6f7&text_color=cdd6f4" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khoipm06&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e&title_color=b4befe&text_color=cdd6f4" alt="Top Languages" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api?username=khoipm06&show_icons=true&count_private=true&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e&title_color=b4befe&icon_color=cba6f7&text_color=cdd6f4" alt="GitHub Stats" height="170" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=khoipm06&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e&title_color=b4befe&text_color=cdd6f4" alt="Top Languages" height="170" />
 </p>
 
 <p align="center">
